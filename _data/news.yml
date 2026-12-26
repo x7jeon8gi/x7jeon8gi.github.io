@@ -10,6 +10,7 @@
 - date: "2026-11"
   html: "Our paper *LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction* has been **accepted to the Research Track of KDD 2027** (acceptance rate 17.8%)."
   html_ko: "*LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction* 논문이 **KDD 2027 Research Track**에 채택되었습니다(채택률 17.8%)."
+  link: { label: "arXiv", label_ko: "arXiv", url: "https://arxiv.org/pdf/2612.23417" }
 
 - date: "2026-10"
   html: "Received the **Best Research Presentation Award (Ph.D. Track)** at the **1st Graduate Research Presentation Competition**, hosted by the Korean Society of Industrial and Systems Engineering (KSIE)."

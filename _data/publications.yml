@@ -42,6 +42,9 @@ international:
     note_ko:     "Research Track 채택 · 채택률 17.8% · 게재 예정"
     keywords:    ["Language-grounded anchors", "Interpretable factor models", "Stock return prediction"]
     selected:    true
+    url:         "https://arxiv.org/pdf/2612.23417"
+    links:
+      - { label: "arXiv", url: "https://arxiv.org/pdf/2612.23417" }
     bibtex: |
       @inproceedings{kim2027lexicon,
         title     = {{LEXICON}: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction},

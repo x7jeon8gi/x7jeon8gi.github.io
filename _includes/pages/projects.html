@@ -10,6 +10,7 @@
 
 {% for g in groups %}
   {% assign key = g | split: "|" | first %}
+  {% if J[key].size == 0 %}{% continue %}{% endif %}
   {% assign hkey = g | split: "|" | last %}
   <h2 class="band" id="{{ key }}">{{ T[hkey] }}</h2>
   {% assign nkey = key | append: "_note" %}
