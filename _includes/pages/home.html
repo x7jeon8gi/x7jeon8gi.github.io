@@ -111,7 +111,8 @@
 <h2 class="band" id="selected-papers">{{ T.selected }}</h2>
 <ul class="pub-list">
   {% for p in P.international %}
-    {% if p.selected %}
+    {% assign first_author = p.authors | first | remove: "*" | remove: "†" | strip %}
+    {% if p.selected and first_author == site.author %}
       {% include publication.html pub=p compact=true %}
     {% endif %}
   {% endfor %}

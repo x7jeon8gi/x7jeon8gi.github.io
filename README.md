@@ -134,7 +134,7 @@ git push -u origin main
   venue_short: "NeurIPS '26"
   year:        2026
   note:        "Spotlight"
-  selected:    true                # 홈페이지 'Selected Publications'에도 노출
+  selected:    true                # 김남형이 저자 목록 첫 번째인 논문만 홈페이지 'Selected Publications'에 표시
   url:         "https://arxiv.org/abs/..."
   links:
     - { label: "PDF",  url: "https://..." }

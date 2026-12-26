@@ -15,7 +15,7 @@
 #   year         : 4-digit year
 #   note         : optional small note (acceptance rate, award, status)
 #   keywords     : optional list, shown as #tags under the entry
-#   selected     : true shows the paper under "Selected Publications" on home
+#   selected     : true features the paper on home if the site author is listed first
 #   url          : link the title points to
 #   links        : optional extra links [{label: "PDF", url: "..."}]
 #   bibtex       : optional BibTeX entry (block scalar, "bibtex: |"); shows a
@@ -90,7 +90,6 @@ international:
     year:        2026
     note:        "pp. 1620–1628 · Acceptance rate ~22%"
     keywords:    ["Realized variance", "Volatility forecasting", "Stochastic differential equations", "Economic regimes", "Zero-shot forecasting", "HAR model"]
-    selected:    true
     note_ko: "pp. 1620–1628 · 채택률 약 22%"
     url:         "https://doi.org/10.1145/3858063.3858770"
     links:
