@@ -17,3 +17,12 @@
     </div>
   </div>
 </header>
+<script>
+  (() => {
+    const header = document.querySelector('.site-header');
+    const syncHeight = () => document.documentElement.style.setProperty('--header-height', header.offsetHeight + 'px');
+    syncHeight();
+    if ('ResizeObserver' in window) new ResizeObserver(syncHeight).observe(header);
+    else window.addEventListener('resize', syncHeight);
+  })();
+</script>
