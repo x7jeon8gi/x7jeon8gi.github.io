@@ -5,14 +5,15 @@
 /* =============================================================================
    Namhyoung Kim · Personal Website
    Laid out like a research-group site: dark navigation bar, a title banner on
-   every subpage, tinted section bands, numbered lists. Separate type for English headings and prose;
-   one family for mixed Korean text. The navy accent matches the PDF CV.
+   every subpage, tinted section bands, numbered lists. Serif for reading,
+   sans for navigation and labels, one navy accent taken from the PDF CV.
    ============================================================================= */
 
 :root {
-  --sans: 'Lato', 'Helvetica Neue', Arial, sans-serif;
-  --heading: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
-  --korean: 'Pretendard Variable', Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  /* Both locales use the same Latin faces. Pretendard supplies Hangul glyphs. */
+  --hangul: 'Pretendard Variable', 'Apple SD Gothic Neo', 'Malgun Gothic';
+  --serif: 'Source Serif 4', 'Source Serif Pro', Georgia, 'Times New Roman', var(--hangul), serif;
+  --sans:  'Source Sans 3', 'Source Sans Pro', var(--hangul), 'Helvetica Neue', Arial, sans-serif;
 
   --max-w: 980px;
 
@@ -53,7 +54,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--fg);
-  font-family: var(--sans);
+  font-family: var(--serif);
   font-size: 17px;
   line-height: 1.62;
   font-variant-numeric: lining-nums;
@@ -88,10 +89,10 @@ p, ul, ol { margin: 0 0 1em; }
   padding-bottom: 10px;
 }
 .site-title {
-  font-family: var(--heading);
-  font-weight: 600;
+  font-family: var(--serif);
+  font-weight: 700;
   font-size: 1.15rem;
-  letter-spacing: -0.015em;
+  letter-spacing: 0.01em;
   color: var(--bar-fg);
 }
 .site-title:hover { color: var(--bar-fg); text-decoration: none; }
@@ -104,8 +105,8 @@ p, ul, ol { margin: 0 0 1em; }
   font-family: var(--sans);
   font-size: 0.8rem;
   font-weight: 600;
-  letter-spacing: 0.01em;
-  text-transform: none;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
 }
 .site-nav a { color: var(--bar-soft); padding: 4px 0; }
 .site-nav a + a::before {
@@ -166,10 +167,10 @@ p, ul, ol { margin: 0 0 1em; }
   margin: 0 0 6px;
 }
 .banner-title {
-  font-family: var(--heading);
+  font-family: var(--sans);
   font-size: 2.1rem;
-  font-weight: 600;
-  letter-spacing: -0.025em;
+  font-weight: 700;
+  letter-spacing: 0.04em;
   line-height: 1.15;
   color: var(--bar-fg);
   margin: 0;
@@ -215,15 +216,15 @@ p, ul, ol { margin: 0 0 1em; }
 }
 
 /* ------------------------------------------------------------ headings -- */
-h1, h2, h3 { font-family: var(--heading); line-height: 1.25; color: var(--fg); }
+h1, h2, h3 { line-height: 1.25; color: var(--fg); }
 
 /* Section band: a tinted strip that runs the full width of the window. */
 h2.band {
-  font-family: var(--heading);
+  font-family: var(--sans);
   font-size: 0.92rem;
-  font-weight: 600;
-  letter-spacing: 0;
-  text-transform: none;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
   color: var(--band-fg);
   background: var(--band);
   box-shadow: 0 0 0 100vmax var(--band);
@@ -309,7 +310,7 @@ button.avatar-wrap:focus-visible { outline: 2px solid var(--accent); outline-off
 }
 .hero h1 {
   font-size: 2.3rem;
-  font-weight: 600;
+  font-weight: 700;
   color: var(--accent);
   margin: 6px 0 8px;
 }
@@ -344,7 +345,7 @@ button.avatar-wrap:focus-visible { outline: 2px solid var(--accent); outline-off
 .counts a { color: var(--fg-soft); }
 .counts a:hover { color: var(--accent); }
 .counts strong {
-  font-family: var(--sans);
+  font-family: var(--serif);
   font-size: 1.2rem;
   color: var(--accent);
   margin-right: 4px;
@@ -430,7 +431,7 @@ button.avatar-wrap:focus-visible { outline: 2px solid var(--accent); outline-off
   white-space: nowrap;
 }
 
-.pub-title { font-family: var(--heading); font-weight: 600; line-height: 1.4; }
+.pub-title { font-weight: 600; line-height: 1.4; }
 .pub-title a { color: var(--fg); }
 .pub-title a:hover { color: var(--accent); }
 
@@ -516,17 +517,17 @@ button.avatar-wrap:focus-visible { outline: 2px solid var(--accent); outline-off
 .intro + .area { margin-top: 26px; }
 .area h2 {
   font-size: 1.3rem;
-  font-weight: 600;
+  font-weight: 700;
   color: var(--accent);
   margin: 0 0 10px;
 }
 .area-text p { color: var(--fg-soft); margin: 0; }
 .area h3 {
-  font-family: var(--heading);
+  font-family: var(--sans);
   font-size: 0.78rem;
-  font-weight: 600;
-  letter-spacing: 0.01em;
-  text-transform: none;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
   color: var(--fg-mute);
   margin: 4px 0 8px;
 }
@@ -623,7 +624,7 @@ button.avatar-wrap:focus-visible { outline: 2px solid var(--accent); outline-off
   font-variant-numeric: tabular-nums;
   padding-top: 2px;
 }
-.cv-entry .title { font-family: var(--heading); font-weight: 600; line-height: 1.4; }
+.cv-entry .title { font-weight: 600; line-height: 1.4; }
 .cv-entry .title a { color: var(--fg); }
 .cv-entry .title a:hover { color: var(--accent); }
 .cv-entry .where { color: var(--fg-soft); font-size: 0.95rem; }
@@ -643,19 +644,15 @@ code {
 }
 
 /* --------------------------------------------------------- korean pages -- */
-html[lang="ko"] { --sans: var(--korean); --heading: var(--korean); }
 html[lang="ko"] body {
   font-size: 16.5px;
   line-height: 1.75;
   word-break: keep-all;
   overflow-wrap: break-word;
 }
-html[lang="ko"] .site-title,
-html[lang="ko"] .counts strong { font-family: var(--korean); margin: 0 1px 0 0; }
+html[lang="ko"] .counts strong { margin: 0 1px 0 0; }
 html[lang="ko"] .site-nav      { letter-spacing: 0; font-size: 0.86rem; }
 html[lang="ko"] .banner-title  { letter-spacing: -0.02em; }
 html[lang="ko"] .banner-eyebrow{ letter-spacing: 0.08em; }
 html[lang="ko"] h2.band        { letter-spacing: 0; font-size: 0.98rem; }
 html[lang="ko"] .area h3       { letter-spacing: 0; font-size: 0.84rem; }
-html[lang="ko"] .pub-venue em  { font-style: normal; }
-
