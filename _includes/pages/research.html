@@ -33,12 +33,10 @@
       {% for rid in area.papers %}
         {% assign hit = P.international | where: "id", rid | first %}
         {% assign where_url = "/publications/" %}
-        {% unless hit %}{% assign hit = P.working_papers | where: "id", rid | first %}{% endunless %}
         {% unless hit %}{% assign hit = P.domestic | where: "id", rid | first %}{% endunless %}
         {% unless hit %}
           {% assign where_url = "/presentations/" %}
           {% assign hit = P.international_talks | where: "id", rid | first %}
-          {% unless hit %}{% assign hit = P.domestic_talks | where: "id", rid | first %}{% endunless %}
         {% endunless %}
         {% if hit %}
         <li>
