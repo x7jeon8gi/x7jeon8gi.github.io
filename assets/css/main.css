@@ -168,10 +168,10 @@ p, ul, ol { margin: 0 0 1em; }
   margin: 0 0 6px;
 }
 .banner-title {
-  font-family: var(--sans);
+  font-family: var(--serif);
   font-size: 2.1rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
+  font-weight: 600;
+  letter-spacing: -0.02em;
   line-height: 1.15;
   color: var(--bar-fg);
   margin: 0;
@@ -653,7 +653,6 @@ html[lang="ko"] body {
 }
 html[lang="ko"] .counts strong { margin: 0 1px 0 0; }
 html[lang="ko"] .site-nav      { letter-spacing: 0; }
-html[lang="ko"] .banner-title  { letter-spacing: -0.02em; }
 html[lang="ko"] .banner-eyebrow{ letter-spacing: 0.08em; }
 html[lang="ko"] h2.band        { letter-spacing: 0; font-size: 0.98rem; }
 html[lang="ko"] .area h3       { letter-spacing: 0; font-size: 0.84rem; }
