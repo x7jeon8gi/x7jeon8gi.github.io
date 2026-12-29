@@ -187,14 +187,6 @@ domestic:
       }
 
 working_papers:
-  - id:          wp-llm-stockdro
-    title:       "LLM-StockDRO"
-    title_ko:    "LLM-StockDRO"
-    venue:       "Working paper"
-    venue_ko:    "Working paper"
-    venue_short: "Working paper"
-    year:        2026
-
   - id:          wp-praxis
     title:       "PRAXIS: Policy-Coupled Group Robustness for Interpretable Deep Hedging"
     authors:     ["Namhyoung Kim", "Jae Wook Song*"]
@@ -203,10 +195,19 @@ working_papers:
     venue_short: "Under review"
     year:        2026
 
-  - id:          wp-dsq
-    title:       "Decision Space Quantization"
-    authors:     ["Namhyoung Kim", "Sungweon Shin", "Jiwon Park", "Jae Wook Song*"]
-    venue:       "Manuscript"
+  - id:          wp-tilt-jepa
+    title:       "TILT-JEPA: Learning from Financial News for Robust Stock Return Prediction"
+    authors:     ["Namhyoung Kim", "Jiwon Park", "Seongwook Park", "Jae Wook Song"]
+    venue:       "Working paper"
+    venue_ko:    "워킹페이퍼"
+    venue_short: "Working paper"
+    year:        2026
+
+  - id:          wp-nile-jepa
+    title:       "NILE-JEPA: Learning Temporal Structure in Cryptocurrency Returns"
+    authors:     ["Namhyoung Kim", "Jae Wook Song"]
+    venue:       "Working paper"
+    venue_ko:    "워킹페이퍼"
     venue_short: "Working paper"
     year:        2026
 
